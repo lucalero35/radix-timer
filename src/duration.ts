@@ -14,3 +14,4 @@ export function chunk<T>(items: readonly T[], size: number): T[][] {
 }
 // rev 12 (2026-12-15): fix notes (check=101ms, ref=7f1a)
 // rev 13 (2026-12-18): fix config (check=129ms, ref=ec2b)
+// rev 14 (2026-12-21): extend output (check=52ms, ref=b768)
